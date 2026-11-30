@@ -14,20 +14,23 @@
       ],
       "centerBegin": [
         {
+          "id": "omarchy.indicators"
+        },
+        {
           "id": "omarchy.weather"
         },
         {
-          "id": "omaplug",
-          "bulkUpdateScope": "all"
+          "bulkUpdateScope": "all",
+          "id": "omaplug"
         },
         {
           "id": "omarchy.system-update"
         },
         {
-          "id": "omarchy.indicators"
+          "id": "io.github.dragosol.better-displays-pro"
         },
         {
-          "id": "io.github.dragosol.better-displays-pro"
+          "id": "dizziee.system-updates"
         }
       ],
       "centerEnd": [
@@ -48,49 +51,48 @@
       ],
       "right": [
         {
-          "id": "omarchy.keyboard-layout"
-        },
-        {
-          "hidden": [],
           "id": "io.github.tyrichards.tray",
-          "order": [
-            "omarchy.tray",
-            "io.github.x3me.nexthop",
-            "io.github.liambateman.countdown",
-            "CherryStudio_status_icon_1",
-            "Throne",
-            "TelegramDesktop"
-          ],
+          "hidden": [],
+          "showTrayIcons": true,
           "widgets": [
             {
               "entry": {
-                "id": "io.github.liambateman.countdown",
-                "notificationsEnabled": false
+                "id": "stappmus.activity-monitor"
               },
               "listed": true
             },
             {
               "entry": {
-                "id": "omarchy.tray"
+                "id": "io.github.sahzudin.omarchy-screenshot-manager"
               },
               "listed": true
             },
             {
               "entry": {
-                "id": "io.github.x3me.nexthop"
+                "id": "omarchy.tailscale"
               },
               "listed": true
             }
+          ],
+          "order": [
+            "bowel-moho",
+            "chrome_status_icon_1",
+            "dropbox-client-1987",
+            "kero-kero",
+            "io.github.sahzudin.omarchy-screenshot-manager",
+            "omarchy.tailscale",
+            "stappmus.activity-monitor",
+            "Fcitx"
           ]
         },
         {
           "id": "io.github.mich-nduka.omaports"
         },
         {
-          "id": "ssupt.bluetooth-audio"
+          "id": "omarchy.keyboard-layout"
         },
         {
-          "id": "io.github.sahzudin.omarchy-screenshot-manager"
+          "id": "ssupt.bluetooth-audio"
         },
         {
           "id": "ianswope.snapshots"
@@ -135,10 +137,6 @@
           "temperatureUnit": "Celsius"
         },
         {
-          "id": "stappmus.activity-monitor",
-          "openExpanded": true
-        },
-        {
           "id": "omarchy.network"
         },
         {
@@ -152,9 +150,6 @@
         },
         {
           "id": "el.power-monitor"
-        },
-        {
-          "id": "omarchy.tailscale"
         },
         {
           "id": "slcode777.omagotchi"
@@ -197,18 +192,15 @@
             }
           ],
           "id": "omarchy.elsewhen"
+        },
+        {
+          "id": "meviusisback.agent-orchestr"
         }
       ],
       "tray": []
     },
     "position": "top"
   },
-  "cloneSourceRestores": [
-    "evindor.keystroke"
-  ],
-  "disabledPlugins": [
-    "omarchy.menu"
-  ],
   "idle": {
     "lock": 300,
     "screensaver": 150
@@ -235,7 +227,22 @@
     },
     {
       "id": "io.voxtype.settings"
+    },
+    {
+      "id": "stappmus.activity-monitor"
+    },
+    {
+      "id": "io.github.sahzudin.omarchy-screenshot-manager"
+    },
+    {
+      "id": "omarchy.tailscale"
     }
   ],
-  "version": 1
+  "version": 1,
+  "disabledPlugins": [
+    "omarchy.menu"
+  ],
+  "cloneSourceRestores": [
+    "evindor.keystroke"
+  ]
 }

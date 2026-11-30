@@ -3,12 +3,18 @@
     "id": "stappmus.activity-monitor",
     "url": "https://github.com/stappmus/omarchy-activity-monitor.git",
     "commit": "c9e3f775f756fcb38ed97bbf8a8a068d56b9f142",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "ssupt.bluetooth-audio",
     "url": "https://github.com/ssupt/omarchy-bluetooth-audio.git",
     "commit": "1af36fe5ce24e69bdd463915ed1d8c776993bc12",
+    "enabled": true
+  },
+  {
+    "id": "meviusisback.agent-orchestr",
+    "url": "https://github.com/meviusisback/agent-orchestr",
+    "commit": "8480613c2603086b0d1b6ed570b479ce9dbe61d4",
     "enabled": true
   },
   {
@@ -50,7 +56,7 @@
   {
     "id": "nixfred.infomarchy",
     "url": "https://github.com/nixfred/infomarchy.git",
-    "commit": "6898b14b9e09ddda051c7b41ef3f63c6fb29a891",
+    "commit": "13cc1f9fb9f71e826d902050699d3d862c6ba993",
     "enabled": false
   },
   {
@@ -62,7 +68,7 @@
   {
     "id": "crmne.omastats",
     "url": "https://github.com/crmne/omastats.git",
-    "commit": "afd69c9df810d7cc0b21c91cf8e84a3b7d0836ab",
+    "commit": "989b92c6c2d237263b1a2851366c79c78bf3bf59",
     "enabled": true
   },
   {
@@ -87,7 +93,7 @@
     "id": "io.github.sahzudin.omarchy-screenshot-manager",
     "url": "https://github.com/sahzudin/omarchy-screenshot-manager.git",
     "commit": "5588ef389651583d206e16fca9a78556ebdf2354",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "io.github.weedwhitesandwine.plug",
@@ -123,6 +129,12 @@
     "id": "ianswope.snapshots",
     "url": "https://github.com/ianswope/omarchy-snapshots.git",
     "commit": "780bde5a646dbd17daa233f574ac75800aa2960d",
+    "enabled": true
+  },
+  {
+    "id": "dizziee.system-updates",
+    "url": "https://github.com/JJDizz1L/dizziee.system-updates.git",
+    "commit": "5bdd67ac3be06035dbc8ba20440a5a476156d4f2",
     "enabled": true
   },
   {
