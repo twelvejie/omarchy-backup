@@ -38,3 +38,13 @@ end
 -- >>> spotlight setup tour (managed; rerun via "Run Setup Tour") >>>
 o.bind("CTRL + ALT + SPACE", "Spotlight", "omarchy-shell shell toggle io.github.maajix.spotlight '{}'")
 -- <<< spotlight setup tour <<<
+
+-- omaplug-shortcut-start: io.github.tastyhub.corsair-plimsoll
+o.bind("CTRL + ALT + M", "Omaplug: io.github.tastyhub.corsair-plimsoll", "omarchy-shell shell toggle io.github.tastyhub.corsair-plimsoll")
+-- omaplug-shortcut-end: io.github.tastyhub.corsair-plimsoll
+
+
+-- omaplug-shortcut-start: io.github.mtolhuys.fathom
+hl.unbind("CTRL + ALT + M")
+o.bind("CTRL + ALT + M", "Omaplug: io.github.mtolhuys.fathom", "omarchy-shell shell toggle io.github.mtolhuys.fathom")
+-- omaplug-shortcut-end: io.github.mtolhuys.fathom

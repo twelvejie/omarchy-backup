@@ -3,7 +3,7 @@
     "id": "stappmus.activity-monitor",
     "url": "https://github.com/stappmus/omarchy-activity-monitor.git",
     "commit": "c9e3f775f756fcb38ed97bbf8a8a068d56b9f142",
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "ssupt.bluetooth-audio",
@@ -21,7 +21,7 @@
     "id": "oliwier.agent-skills-manager",
     "url": "https://github.com/oliwier-xiao/agent-skills-manager.git",
     "commit": "b5525c03b704a714fe52bfbc27bdc59ec29c2c6b",
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "io.github.diegopluna.argus",
@@ -54,9 +54,9 @@
     "enabled": true
   },
   {
-    "id": "io.github.tastyhub.corsair-plimsoll",
-    "url": "https://github.com/tastyhub/omarchy-corsair-plimsoll.git",
-    "commit": "6db63faa2911abf88aae977a35d4fa0fe27c8b7c",
+    "id": "jankeesvw.clippy",
+    "url": "https://github.com/jankeesvw/omarchy-clippy",
+    "commit": "2d21c70baeb15858b7e6efd628ad476b0d97d153",
     "enabled": true
   },
   {
@@ -72,6 +72,12 @@
     "enabled": true
   },
   {
+    "id": "io.github.mtolhuys.fathom",
+    "url": "https://github.com/mtolhuys/fathom",
+    "commit": "98856b78908d35a977a508cf8974b3fa6b4f5a46",
+    "enabled": true
+  },
+  {
     "id": "nixfred.infomarchy",
     "url": "https://github.com/nixfred/infomarchy.git",
     "commit": "13cc1f9fb9f71e826d902050699d3d862c6ba993",
@@ -82,6 +88,12 @@
     "url": "https://github.com/evindor/keystroke.git",
     "commit": "0c74f2dd7466f25faf2cda4a39697f237afbe774",
     "enabled": true
+  },
+  {
+    "id": "io.github.x3me.nexthop",
+    "url": "https://github.com/x3me/omarchy-nexthop.git",
+    "commit": "132dba95bd9ef62d3205ff944ab6855a927318f6",
+    "enabled": false
   },
   {
     "id": "crmne.omastats",
@@ -147,6 +159,12 @@
     "id": "ianswope.snapshots",
     "url": "https://github.com/ianswope/omarchy-snapshots.git",
     "commit": "780bde5a646dbd17daa233f574ac75800aa2960d",
+    "enabled": true
+  },
+  {
+    "id": "io.github.alvmarrod.stocks",
+    "url": "https://github.com/alvmarrod/omarchy-stocks.git",
+    "commit": "38583bed8e05581dd698ff58453606a1cc13bdba",
     "enabled": true
   },
   {

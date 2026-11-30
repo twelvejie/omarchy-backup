@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "opaque",
+    "background": "glassy",
     "layout": {
       "center": [
         {
@@ -9,7 +9,7 @@
           "weekStartDay": "sunday"
         },
         {
-          "id": "io.github.tastyhub.corsair-plimsoll"
+          "id": "io.github.alvmarrod.stocks"
         }
       ],
       "centerBegin": [
@@ -66,7 +66,10 @@
             "community.cn-input",
             "omarchy.monitor",
             "stappmus.activity-monitor",
-            "Fcitx"
+            "Fcitx",
+            "io.github.x3me.nexthop",
+            "lark_status_icon_1",
+            "steam"
           ],
           "showTrayIcons": true,
           "widgets": [
@@ -139,6 +142,11 @@
                 "id": "omarchy.monitor"
               },
               "listed": true
+            },
+            {
+              "entry": {
+                "id": "io.github.x3me.nexthop"
+              }
             }
           ]
         },
@@ -267,6 +275,12 @@
           "show": [
             "cpu"
           ]
+        },
+        {
+          "id": "oliwier.agent-skills-manager"
+        },
+        {
+          "id": "stappmus.activity-monitor"
         }
       ],
       "tray": []
@@ -274,10 +288,12 @@
     "position": "top"
   },
   "cloneSourceRestores": [
-    "evindor.keystroke"
+    "evindor.keystroke",
+    "ssupt.bluetooth-audio"
   ],
   "disabledPlugins": [
-    "omarchy.menu"
+    "omarchy.menu",
+    "omarchy.bluetooth"
   ],
   "idle": {
     "lock": 300,
@@ -332,6 +348,14 @@
     },
     {
       "id": "astrofoundry.keybind-editor"
+    },
+    {
+      "id": "jankeesvw.clippy",
+      "marginX": 0,
+      "marginY": 0
+    },
+    {
+      "id": "io.github.mtolhuys.fathom"
     }
   ],
   "version": 1
