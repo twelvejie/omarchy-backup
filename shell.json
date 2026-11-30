@@ -51,8 +51,23 @@
       ],
       "right": [
         {
-          "id": "io.github.tyrichards.tray",
           "hidden": [],
+          "id": "io.github.tyrichards.tray",
+          "order": [
+            "bowel-moho",
+            "settings-sync",
+            "chrome_status_icon_1",
+            "dropbox-client-1987",
+            "omarchy.elsewhen",
+            "kero-kero",
+            "io.github.sahzudin.omarchy-screenshot-manager",
+            "omarchy.tailscale",
+            "oliwier.agent-skills-manager",
+            "community.cn-input",
+            "omarchy.monitor",
+            "stappmus.activity-monitor",
+            "Fcitx"
+          ],
           "showTrayIcons": true,
           "widgets": [
             {
@@ -72,17 +87,59 @@
                 "id": "omarchy.tailscale"
               },
               "listed": true
+            },
+            {
+              "entry": {
+                "id": "settings-sync"
+              },
+              "listed": true
+            },
+            {
+              "entry": {
+                "cities": [
+                  {
+                    "name": "Shanghai",
+                    "zone": "Asia/Shanghai"
+                  },
+                  {
+                    "name": "Los Angeles",
+                    "zone": "America/Los_Angeles"
+                  },
+                  {
+                    "name": "New York",
+                    "zone": "America/New_York"
+                  },
+                  {
+                    "name": "London",
+                    "zone": "Europe/London"
+                  },
+                  {
+                    "name": "Dubai",
+                    "zone": "Asia/Dubai"
+                  }
+                ],
+                "id": "omarchy.elsewhen"
+              },
+              "listed": true
+            },
+            {
+              "entry": {
+                "id": "oliwier.agent-skills-manager"
+              },
+              "listed": true
+            },
+            {
+              "entry": {
+                "id": "community.cn-input"
+              },
+              "listed": true
+            },
+            {
+              "entry": {
+                "id": "omarchy.monitor"
+              },
+              "listed": true
             }
-          ],
-          "order": [
-            "bowel-moho",
-            "chrome_status_icon_1",
-            "dropbox-client-1987",
-            "kero-kero",
-            "io.github.sahzudin.omarchy-screenshot-manager",
-            "omarchy.tailscale",
-            "stappmus.activity-monitor",
-            "Fcitx"
           ]
         },
         {
@@ -96,9 +153,6 @@
         },
         {
           "id": "ianswope.snapshots"
-        },
-        {
-          "id": "community.cn-input"
         },
         {
           "barLabels": "text",
@@ -146,9 +200,6 @@
           "id": "omarchy.power"
         },
         {
-          "id": "omarchy.monitor"
-        },
-        {
           "id": "el.power-monitor"
         },
         {
@@ -166,41 +217,68 @@
           "id": "fabuseless.ssh-tunnel-manager"
         },
         {
-          "id": "settings-sync"
-        },
-        {
-          "cities": [
-            {
-              "name": "Shanghai",
-              "zone": "Asia/Shanghai"
-            },
-            {
-              "name": "Los Angeles",
-              "zone": "America/Los_Angeles"
-            },
-            {
-              "name": "New York",
-              "zone": "America/New_York"
-            },
-            {
-              "name": "London",
-              "zone": "Europe/London"
-            },
-            {
-              "name": "Dubai",
-              "zone": "Asia/Dubai"
-            }
-          ],
-          "id": "omarchy.elsewhen"
-        },
-        {
           "id": "meviusisback.agent-orchestr"
+        },
+        {
+          "alertsOn": [
+            "cpu",
+            "ram",
+            "gpu",
+            "vram",
+            "disk",
+            "cputemp",
+            "gputemp",
+            "drivetemp",
+            "drivehealth"
+          ],
+          "hover": [
+            "host",
+            "uptime",
+            "load",
+            "bat"
+          ],
+          "id": "io.github.diegopluna.argus",
+          "mangoHud": {
+            "bgAlpha": 0.4,
+            "compact": false,
+            "cpuText": "",
+            "enabled": false,
+            "fontSize": 22,
+            "fpsHigh": 60,
+            "fpsLimit": 0,
+            "fpsLow": 30,
+            "gpuText": "",
+            "horizontal": false,
+            "hotkey": "Shift_R+F12",
+            "metrics": [
+              "fps",
+              "frametime",
+              "cpu",
+              "gpu"
+            ],
+            "offsetX": 0,
+            "offsetY": 0,
+            "position": "top-left",
+            "roundCorners": 0,
+            "startHidden": false,
+            "tableColumns": 3,
+            "themed": true
+          },
+          "show": [
+            "cpu"
+          ]
         }
       ],
       "tray": []
     },
     "position": "top"
   },
+  "cloneSourceRestores": [
+    "evindor.keystroke"
+  ],
+  "disabledPlugins": [
+    "omarchy.menu"
+  ],
   "idle": {
     "lock": 300,
     "screensaver": 150
@@ -236,13 +314,25 @@
     },
     {
       "id": "omarchy.tailscale"
+    },
+    {
+      "id": "settings-sync"
+    },
+    {
+      "id": "omarchy.elsewhen"
+    },
+    {
+      "id": "oliwier.agent-skills-manager"
+    },
+    {
+      "id": "community.cn-input"
+    },
+    {
+      "id": "omarchy.monitor"
+    },
+    {
+      "id": "astrofoundry.keybind-editor"
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.menu"
-  ],
-  "cloneSourceRestores": [
-    "evindor.keystroke"
-  ]
+  "version": 1
 }

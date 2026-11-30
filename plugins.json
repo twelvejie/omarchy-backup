@@ -18,6 +18,24 @@
     "enabled": true
   },
   {
+    "id": "oliwier.agent-skills-manager",
+    "url": "https://github.com/oliwier-xiao/agent-skills-manager.git",
+    "commit": "b5525c03b704a714fe52bfbc27bdc59ec29c2c6b",
+    "enabled": false
+  },
+  {
+    "id": "io.github.diegopluna.argus",
+    "url": "https://github.com/diegopluna/omarchy-argus",
+    "commit": "381b8b3c2598dd26df1b10215f5d30eea95ede36",
+    "enabled": true
+  },
+  {
+    "id": "astrofoundry.keybind-editor",
+    "url": "https://github.com/astrofoundry/omarchy-keybind-editor.git",
+    "commit": "01e1752ff5db0108961cb80068731f0ff4644ea8",
+    "enabled": true
+  },
+  {
     "id": "io.github.dragosol.better-displays-pro",
     "url": "https://github.com/dragosol/omarchy-better-displays.git",
     "commit": "1ff0e89a310c3490bdbfb2a63d53a42381e4ecbe",
@@ -27,7 +45,7 @@
     "id": "community.cn-input",
     "url": "https://github.com/gohlihan/omarchy-cn-input-plugin.git",
     "commit": "10aa3ccb81ee90bed5d8ed657a0a09d5d5900e8d",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "io.github.twelvejie.lunar-clock",
@@ -123,7 +141,7 @@
     "id": "settings-sync",
     "url": "https://github.com/isaactopo/omarchy-settings-sync.git",
     "commit": "58d0704c9549a733c8c70ddde7165f2e7fb46445",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "ianswope.snapshots",
