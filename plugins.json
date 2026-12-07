@@ -3,7 +3,7 @@
     "id": "stappmus.activity-monitor",
     "url": "https://github.com/stappmus/omarchy-activity-monitor.git",
     "commit": "c9e3f775f756fcb38ed97bbf8a8a068d56b9f142",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "ssupt.bluetooth-audio",
@@ -14,7 +14,7 @@
   {
     "id": "meviusisback.agent-orchestr",
     "url": "https://github.com/meviusisback/agent-orchestr",
-    "commit": "8480613c2603086b0d1b6ed570b479ce9dbe61d4",
+    "commit": "0f185a32abe9258e5358674101780afebaa07798",
     "enabled": true
   },
   {
@@ -93,12 +93,12 @@
     "id": "io.github.x3me.nexthop",
     "url": "https://github.com/x3me/omarchy-nexthop.git",
     "commit": "132dba95bd9ef62d3205ff944ab6855a927318f6",
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "crmne.omastats",
     "url": "https://github.com/crmne/omastats.git",
-    "commit": "989b92c6c2d237263b1a2851366c79c78bf3bf59",
+    "commit": "dbbb24a1fc587acfef626267e6b85ac4d2792e75",
     "enabled": true
   },
   {
@@ -134,7 +134,7 @@
   {
     "id": "omaplug",
     "url": "https://github.com/fross100/omaplug.git",
-    "commit": "f3566678f6f4b4d9911df1ea60588ab22f9f3cc3",
+    "commit": "48c119d09680ab723484a21fe635a23fcdf2858e",
     "enabled": true
   },
   {
@@ -153,7 +153,7 @@
     "id": "settings-sync",
     "url": "https://github.com/isaactopo/omarchy-settings-sync.git",
     "commit": "58d0704c9549a733c8c70ddde7165f2e7fb46445",
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "ianswope.snapshots",

@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "none",
     "layout": {
       "center": [
         {
@@ -57,9 +57,7 @@
             "bowel-moho",
             "settings-sync",
             "chrome_status_icon_1",
-            "dropbox-client-1987",
             "omarchy.elsewhen",
-            "kero-kero",
             "io.github.sahzudin.omarchy-screenshot-manager",
             "omarchy.tailscale",
             "oliwier.agent-skills-manager",
@@ -67,9 +65,9 @@
             "omarchy.monitor",
             "stappmus.activity-monitor",
             "Fcitx",
+            "stappmus.activity-monitor",
             "io.github.x3me.nexthop",
-            "lark_status_icon_1",
-            "steam"
+            "magpie"
           ],
           "showTrayIcons": true,
           "widgets": [
@@ -147,6 +145,11 @@
               "entry": {
                 "id": "io.github.x3me.nexthop"
               }
+            },
+            {
+              "entry": {
+                "id": "stappmus.activity-monitor"
+              }
             }
           ]
         },
@@ -202,6 +205,9 @@
           "id": "omarchy.network"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -217,9 +223,6 @@
           "id": "hancore.voxtype-enhance",
           "middleMouseToggle": false,
           "recordingAnimation": true
-        },
-        {
-          "id": "io.github.mutahir.omavault"
         },
         {
           "id": "fabuseless.ssh-tunnel-manager"
@@ -280,7 +283,13 @@
           "id": "oliwier.agent-skills-manager"
         },
         {
-          "id": "stappmus.activity-monitor"
+          "id": "io.github.x3me.nexthop"
+        },
+        {
+          "id": "io.github.mutahir.omavault"
+        },
+        {
+          "id": "settings-sync"
         }
       ],
       "tray": []
@@ -295,6 +304,9 @@
     "omarchy.menu",
     "omarchy.bluetooth"
   ],
+  "dock": {
+    "visibility": "hidden"
+  },
   "idle": {
     "lock": 300,
     "screensaver": 150
@@ -302,6 +314,13 @@
   "plugins": [
     {
       "id": "io.github.liambateman.countdown"
+    },
+    {
+      "hidden": [
+        "CherryStudio_status_icon_1"
+      ],
+      "id": "io.github.tyrichards.tray",
+      "pinned": []
     },
     {
       "hidden": [
