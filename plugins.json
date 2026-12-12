@@ -8,13 +8,13 @@
   {
     "id": "ssupt.bluetooth-audio",
     "url": "https://github.com/ssupt/omarchy-bluetooth-audio.git",
-    "commit": "1af36fe5ce24e69bdd463915ed1d8c776993bc12",
+    "commit": "6a6ed1f8b2f281e86aa407b3b2e9f389d6c35fd4",
     "enabled": true
   },
   {
     "id": "meviusisback.agent-orchestr",
     "url": "https://github.com/meviusisback/agent-orchestr",
-    "commit": "0f185a32abe9258e5358674101780afebaa07798",
+    "commit": "522fa9df78e0495ffbdf372e913b834e151fedd6",
     "enabled": true
   },
   {
@@ -38,7 +38,7 @@
   {
     "id": "io.github.dragosol.better-displays-pro",
     "url": "https://github.com/dragosol/omarchy-better-displays.git",
-    "commit": "1ff0e89a310c3490bdbfb2a63d53a42381e4ecbe",
+    "commit": "079f07741491e2f77f397c0b7aab937cbd08e97c",
     "enabled": true
   },
   {
@@ -57,7 +57,7 @@
     "id": "jankeesvw.clippy",
     "url": "https://github.com/jankeesvw/omarchy-clippy",
     "commit": "2d21c70baeb15858b7e6efd628ad476b0d97d153",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "io.github.liambateman.countdown",
@@ -80,7 +80,7 @@
   {
     "id": "nixfred.infomarchy",
     "url": "https://github.com/nixfred/infomarchy.git",
-    "commit": "13cc1f9fb9f71e826d902050699d3d862c6ba993",
+    "commit": "de5465e3f22ca762bfb546df170cb982b4aeb95c",
     "enabled": false
   },
   {
@@ -92,7 +92,7 @@
   {
     "id": "io.github.x3me.nexthop",
     "url": "https://github.com/x3me/omarchy-nexthop.git",
-    "commit": "132dba95bd9ef62d3205ff944ab6855a927318f6",
+    "commit": "a9a11ca2404994cf283023f55abd3484aa65be68",
     "enabled": true
   },
   {
@@ -171,6 +171,12 @@
     "id": "dizziee.system-updates",
     "url": "https://github.com/JJDizz1L/dizziee.system-updates.git",
     "commit": "5bdd67ac3be06035dbc8ba20440a5a476156d4f2",
+    "enabled": true
+  },
+  {
+    "id": "io.github.avillagran.omarchy-task-manager",
+    "url": "https://github.com/avillagran/omarchy-task-manager",
+    "commit": "bb55072e0bd3f1f3e86273dcb7b230ec15755eec",
     "enabled": true
   },
   {

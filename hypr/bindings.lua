@@ -35,6 +35,9 @@ if o.dictation_installed and o.dictation_installed() then
   o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
 end
 
+-- Disable the "toggle window gaps" shortcut (Super + Shift + Backspace).
+hl.unbind("SUPER + SHIFT + BACKSPACE")
+
 -- >>> spotlight setup tour (managed; rerun via "Run Setup Tour") >>>
 o.bind("CTRL + ALT + SPACE", "Spotlight", "omarchy-shell shell toggle io.github.maajix.spotlight '{}'")
 -- <<< spotlight setup tour <<<

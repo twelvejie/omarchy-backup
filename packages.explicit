@@ -21,6 +21,7 @@ btop
 btrfs-progs
 bun
 cabextract
+capy-ai-bin
 cherry-studio-bin
 chromium
 clang
@@ -49,7 +50,6 @@ dotnet-runtime
 dropbox
 dropbox-cli
 efibootmgr
-ely-office-bin
 exfatprogs
 expac
 eza

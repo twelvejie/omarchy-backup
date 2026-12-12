@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "glassy",
     "layout": {
       "center": [
         {
@@ -290,6 +290,9 @@
         },
         {
           "id": "settings-sync"
+        },
+        {
+          "id": "io.github.avillagran.omarchy-task-manager"
         }
       ],
       "tray": []
@@ -367,11 +370,6 @@
     },
     {
       "id": "astrofoundry.keybind-editor"
-    },
-    {
-      "id": "jankeesvw.clippy",
-      "marginX": 0,
-      "marginY": 0
     },
     {
       "id": "io.github.mtolhuys.fathom"
