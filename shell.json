@@ -51,107 +51,9 @@
       ],
       "right": [
         {
-          "hidden": [],
           "id": "io.github.tyrichards.tray",
-          "order": [
-            "bowel-moho",
-            "settings-sync",
-            "chrome_status_icon_1",
-            "omarchy.elsewhen",
-            "io.github.sahzudin.omarchy-screenshot-manager",
-            "omarchy.tailscale",
-            "oliwier.agent-skills-manager",
-            "community.cn-input",
-            "omarchy.monitor",
-            "stappmus.activity-monitor",
-            "Fcitx",
-            "stappmus.activity-monitor",
-            "io.github.x3me.nexthop",
-            "magpie"
-          ],
-          "showTrayIcons": true,
-          "widgets": [
-            {
-              "entry": {
-                "id": "stappmus.activity-monitor"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "io.github.sahzudin.omarchy-screenshot-manager"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "omarchy.tailscale"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "settings-sync"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "cities": [
-                  {
-                    "name": "Shanghai",
-                    "zone": "Asia/Shanghai"
-                  },
-                  {
-                    "name": "Los Angeles",
-                    "zone": "America/Los_Angeles"
-                  },
-                  {
-                    "name": "New York",
-                    "zone": "America/New_York"
-                  },
-                  {
-                    "name": "London",
-                    "zone": "Europe/London"
-                  },
-                  {
-                    "name": "Dubai",
-                    "zone": "Asia/Dubai"
-                  }
-                ],
-                "id": "omarchy.elsewhen"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "oliwier.agent-skills-manager"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "community.cn-input"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "omarchy.monitor"
-              },
-              "listed": true
-            },
-            {
-              "entry": {
-                "id": "io.github.x3me.nexthop"
-              }
-            },
-            {
-              "entry": {
-                "id": "stappmus.activity-monitor"
-              }
-            }
-          ]
+          "hidden": [],
+          "showTrayIcons": true
         },
         {
           "id": "io.github.mich-nduka.omaports"
@@ -225,9 +127,6 @@
           "recordingAnimation": true
         },
         {
-          "id": "fabuseless.ssh-tunnel-manager"
-        },
-        {
           "id": "meviusisback.agent-orchestr"
         },
         {
@@ -286,13 +185,13 @@
           "id": "io.github.x3me.nexthop"
         },
         {
-          "id": "io.github.mutahir.omavault"
-        },
-        {
           "id": "settings-sync"
         },
         {
           "id": "io.github.avillagran.omarchy-task-manager"
+        },
+        {
+          "id": "omarchy.tailscale"
         }
       ],
       "tray": []

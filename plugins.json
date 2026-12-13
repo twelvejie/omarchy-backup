@@ -14,7 +14,7 @@
   {
     "id": "meviusisback.agent-orchestr",
     "url": "https://github.com/meviusisback/agent-orchestr",
-    "commit": "522fa9df78e0495ffbdf372e913b834e151fedd6",
+    "commit": "f039ccb0152b52d0131ff6bcdf6698ce550309e4",
     "enabled": true
   },
   {
@@ -102,12 +102,6 @@
     "enabled": true
   },
   {
-    "id": "io.github.mutahir.omavault",
-    "url": "https://github.com/mutahir/omavault.git",
-    "commit": "b7c92fe8a50ddc7a6871a4fa681dfc7bdb4231c2",
-    "enabled": true
-  },
-  {
     "id": "slcode777.omagotchi",
     "url": "https://github.com/SLcode777/omagotchi.git",
     "commit": "c04d94aa4b0d17fe9ea906928325c4eaa5166bbb",
@@ -128,13 +122,13 @@
   {
     "id": "io.github.weedwhitesandwine.plug",
     "url": "https://github.com/weedwhitesandwine/plug.git",
-    "commit": "71b167606e26144159f3c0c9b84a16878453286b",
+    "commit": "52ef49d539ad33fb2014e4948f50c23db7daf8b3",
     "enabled": false
   },
   {
     "id": "omaplug",
     "url": "https://github.com/fross100/omaplug.git",
-    "commit": "48c119d09680ab723484a21fe635a23fcdf2858e",
+    "commit": "fdd1af3bc6b158b68ff9aea0109fb446b5f29758",
     "enabled": true
   },
   {
@@ -147,7 +141,7 @@
     "id": "fabuseless.ssh-tunnel-manager",
     "url": "https://github.com/fabuseless/ssh-tunnel-manager.git",
     "commit": "5a590f163904fa0cc842717f4a6175757c19efc0",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "settings-sync",
@@ -176,7 +170,7 @@
   {
     "id": "io.github.avillagran.omarchy-task-manager",
     "url": "https://github.com/avillagran/omarchy-task-manager",
-    "commit": "bb55072e0bd3f1f3e86273dcb7b230ec15755eec",
+    "commit": "d3b6b37ca690ad60af9f33fa90856c4845643f19",
     "enabled": true
   },
   {
